@@ -1,0 +1,17 @@
+{
+  "name": "MaskTweak",
+  "short_name": "MaskTweak",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#090513",
+  "theme_color": "#090513",
+  "description": "MaskTweak: обои, каталог твиков, репозитории и проверка jailbreak-совместимости.",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
